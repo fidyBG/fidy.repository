@@ -1318,7 +1318,7 @@ Auto-Update: Checks GitHub every 30 minutes for new commits and forces Kodi to r
 			<news>1.0.0: Initial release. Automatic and manual search, release selection, Bulgarian subtitles.</news>
 		</extension>
 	</addon>
-	<addon id="plugin.video.btv.plus" name="BTV PLUS" version="0.21.0.3" provider-name="Majide">
+	<addon id="plugin.video.btv.plus" name="BTV PLUS" version="0.21.0.4" provider-name="Majide">
 		<requires>
 			<import addon="xbmc.python" version="3.0.0"/>
 			<import addon="script.module.requests" version="2.19.0"/>
