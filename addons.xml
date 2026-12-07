@@ -899,6 +899,24 @@ Auto-Update: Checks GitHub every 30 minutes for new commits and forces Kodi to r
 			</assets>
 		</extension>
 	</addon>
+	<addon id="service.forcekill" name="Force EXIT" version="1.00" provider-name="fidyBG">
+		<requires>
+			<import addon="xbmc.python" version="3.0.0"/>
+		</requires>
+		<extension point="xbmc.service" library="service.py"/>
+		<extension point="xbmc.addon.metadata">
+			<summary lang="bg">Принудително затваря Коди след изход</summary>
+			<summary lang="en">Kills Kodi after exit</summary>
+			<description lang="bg">След натискане на бутона ИЗХОД, изчаква няколко секунди и принудително спира Коди, ако все още процеса е активен, предотвратявайки евентуални проблеми за Android TV при следващото стартиране на Коди.</description>
+			<description lang="en">After Exit is pressed, waits a few seconds and force stops the Kodi process, if it is still running, preventing the future issues for Android TV on the next Kodi launch.</description>
+			<disclaimer lang="bg">Неофициална версия. Ползвате на собствена отговорност!</disclaimer>
+			<disclaimer lang="en">Unofficial version. Use at own risk!</disclaimer>
+			<platform>android-armv7</platform>
+			<assets>
+				<icon>icon.png</icon>
+			</assets>
+		</extension>
+	</addon>
 	<addon id="plugin.program.gitsync" name="GitHub Sync" version="1.10" provider-name="fidyBG">
 		<requires>
 			<import addon="xbmc.python" version="3.0.0"/>
