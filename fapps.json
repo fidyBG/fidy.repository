@@ -1,6 +1,20 @@
 {
   "apps": [
     {
+      "title": "Sparkle TV Plus",
+      "description": "💠Дата на добавяне: 14.12.2026\n💠Компилация: fidyBG\n💠Категория: Телевизия\n💠Описание: Лесен за употреба първокласен IPTV плейър, който издига гледането на телевизия на ново ниво и не прави компромис с функционалността. Поддържат се всички модерни формати - m3u, Xtream кодове, Stalker портали, xmltv, както и достъп до лични сървъри и устройства - Enigma2, HD HomeRun, Plex и Jellyfin.\n⚠️Модифицирана версия на български език (устройството също трябва да е на български!).",
+      "url": "http://dl.dropbox.com/scl/fi/q0lj2p7piczrz0yipkpvw/Sparkle-TV-Plus-2.4.1-fidyBG.apk?rlkey=bso0jcq4dyfovf6w1r2u4lfx6&st=2ujh0u1p&dl=1",
+      "ver": " v2.4.1",
+      "category": "Телевизия"
+    },
+    {
+      "title": "KingInstaller",
+      "description": "💠Дата на добавяне: 14.12.2026\n💠Компилация: Официална\n💠Категория: Авто\n💠Описание: Инсталатор за APK файлове, с помощта на който инсталираните приложения се представят пред системата като инсталирани от Google Play. Така приложенията работят, като заобикалят ограниченията - много полезно за Android Auto.",
+      "url": "http://dl.dropbox.com/scl/fi/5d90cnqyubqekz36c72bp/KingInstaller-2.6.3-Official.apk?rlkey=inxubkbiob8389dwynhl7k02f&st=0pg75k6x&dl=1",
+      "ver": " v2.6.3",
+      "category": "Авто"
+    },
+    {
       "title": "atvTools Premium",
       "description": "💠Дата на добавяне: 13.12.2026\n💠Компилация: MadKarma\n💠Категория: Инструменти\n💠Описание: Мощен инструмент, предназначен за пълно управление на Android TV устройства директно от смартфон чрез ADB (Android Debug Bridge). За да работи, трябва да активирате \"Опции за програмисти\" (Developer Options) и включите \"Отстраняване на грешки през USB\" в настройките на устройството. Приложението ви позволява да инсталирате, отваряте, изтривате, прехвърляте, деактивирате и активирате приложенията (дори и системните) на всички налични телевизионни устройства в домашната мрежа. Също така може да управлявате файловете, като имате пълен достъп до всички папки с вградения файлов мениджър. Поддържа дистанционно управление с бутони или с мишка, изпълнява команди през ADB Shell терминал, въвежда и редактира текст, показва използването на ресурсите (процесор, памет, мрежа, хранилище), прави екранна снимка или видео, изчиства кеша, рестартира устройството и още много други.",
       "url": "http://dl.dropbox.com/scl/fi/d9zms0pxwozpv8eh93zyf/atvTools-Premium-2.0.0.60-MadKarma.apk?rlkey=x7xnsw8v7r5em73p7ugozrepn&st=ep5sxd8r&dl=1",
@@ -27,13 +41,6 @@
       "url": "http://dl.dropbox.com/scl/fi/l3e0tbzqtq092j3rcmwtm/Monet-Launcher-Premium-1.1.8-TryRoom.apk?rlkey=opd4wqhza97w1twinmg7kg4qz&st=qr4o9pb7&dl=1",
       "ver": " v1.1.8",
       "category": "Лаунчъри"
-    },
-    {
-      "title": "KingInstaller",
-      "description": "💠Дата на добавяне: 13.12.2026\n💠Компилация: Официална\n💠Категория: Авто\n💠Описание: Инсталатор за APK файлове, с помощта на който инсталираните приложения се представят пред системата като инсталирани от Google Play. Така приложенията работят, като заобикалят ограниченията - много полезно за Android Auto.",
-      "url": "http://dl.dropbox.com/scl/fi/7uy7k22cvyx0oq4a27t9n/KingInstaller-2.6.2-Official.apk?rlkey=2tv1gbwfo078s1i0s3f2hn1wy&st=em4xr80q&dl=1",
-      "ver": " v2.6.2",
-      "category": "Авто"
     },
     {
       "title": "CarWeb",
@@ -272,13 +279,6 @@
       "url": "http://dl.dropbox.com/scl/fi/s652ksx8waexyvq9fe0lv/EchoGram-Premium-1.1.0-TryRoom.apk?rlkey=bzemxy30yav420vfffdy9csva&st=xdn7o1hp&dl=1",
       "ver": " v1.1.0",
       "category": "Плейъри"
-    },
-    {
-      "title": "Sparkle TV Plus",
-      "description": "💠Дата на добавяне: 20.11.2026\n💠Компилация: fidyBG\n💠Категория: Телевизия\n💠Описание: Лесен за употреба първокласен IPTV плейър, който издига гледането на телевизия на ново ниво и не прави компромис с функционалността. Поддържат се всички модерни формати - m3u, Xtream кодове, Stalker портали, xmltv, както и достъп до лични сървъри и устройства - Enigma2, HD HomeRun, Plex и Jellyfin.\n⚠️Модифицирана версия на български език (устройството също трябва да е на български!).",
-      "url": "http://dl.dropbox.com/scl/fi/k4ks6iua6mjmizpjinhq7/Sparkle-TV-Plus-2.4.0-fidyBG.apk?rlkey=62ek16cqkvo8mprbliu38c0ih&st=2snjfohu&dl=1",
-      "ver": " v2.4.0",
-      "category": "Телевизия"
     },
     {
       "title": "SmartTube",
