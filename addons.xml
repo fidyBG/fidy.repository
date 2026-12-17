@@ -1176,7 +1176,7 @@ Auto-Update: Checks GitHub every 30 minutes for new commits and forces Kodi to r
 			</assets>
 		</extension>
 	</addon>
-	<addon id="service.subtitles.modedbg" name="Bulgarian Subs" version="2026.06.13.01.fmod" provider-name="MartinStZ">
+	<addon id="service.subtitles.modedbg" name="Bulgarian Subs" version="2026.12.16.01.fmod" provider-name="MartinStZ">
 		<requires>
 			<import addon="script.module.beautifulsoup4" version="4.3.2"/>
 			<import addon="script.module.requests" version="1.1.0"/>
@@ -1186,12 +1186,10 @@ Auto-Update: Checks GitHub every 30 minutes for new commits and forces Kodi to r
 		<extension point="xbmc.addon.metadata">
 			<summary lang="en">Bulgarian Subtitle Service</summary>
 			<summary lang="bg">Добавка за български субтитри</summary>
-			<description lang="en">Subtitles from:[CR] - subsunacs.net[CR] - subs.sab.bz[CR] - yavka.net[CR] - subsland.com[CR] - vladOOn.mooo.com[CR] - bayflix.sb[CR] - easternspirit.org</description>
-			<description lang="bg">Добавката търси в следните сайтове за субтитри:[CR] - subsunacs.net[CR] - subs.sab.bz[CR] - yavka.net[CR] - subsland.com[CR] - vladOOn.mooo.com[CR] - bayflix.sb[CR] - easternspirit.org</description>
+			<description lang="en">Subtitles from:[CR] - subsunacs.net[CR] - subs.sab.bz[CR] - subsland.com[CR] - vladOOn.mooo.com</description>
+			<description lang="bg">Добавката търси в следните сайтове за субтитри:[CR] - subsunacs.net[CR] - subs.sab.bz[CR] - subsland.com[CR] - vladOOn.mooo.com</description>
 			<disclaimer lang="en">Modification. Use at own risk!</disclaimer>
 			<disclaimer lang="bg">Модифицирана версия. Ползвате на собствена отговорност!</disclaimer>
-			<news lang="bg">•Добавен е BayFlix.sb</news>
-			<news lang="en">•Added BayFlix.sb</news>
 			<assets>
 				<icon>subsbg.png</icon>
 			</assets>
