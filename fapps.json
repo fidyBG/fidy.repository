@@ -1,6 +1,13 @@
 {
   "apps": [
     {
+      "title": "Flux BG",
+      "description": "💠Дата на добавяне: 30.12.2026\n💠Компилация: fidyBG\n💠Категория: Стрийминг\n💠Описание: Гледайте филми, сериали и телевизия в едно приложение за Android TV и Google TV. Flux събира в себе си красив каталог с информация от TMDB, търсене на торент релийзи чрез парсър сървъри Jackett/Prowlarr или JacRed, вграден торент енджин и плейър. Ако желаете може да ползвате и външен торент сървър (напр.TorrServe) или плейър по желание (напр.KODI,VLC,Vimu).\n⚠️Модифицирана версия на български език.",
+      "url": "http://dl.dropbox.com/scl/fi/91nb0yn0755po9yrfnuxp/Flux-BG-v1.72-fidyBG.apk?rlkey=ma4bqexs2pv3porbi308ie75t&st=w0hdfuh6&dl=1",
+      "ver": " v1.72",
+      "category": "Стрийминг"
+    },
+    {
       "title": "SmartTube",
       "description": "💠Дата на добавяне: 29.12.2026\n💠Компилация: Официална\n💠Категория: Стрийминг\n💠Описание: Медиен клиент за YouTube с отворен код за Android TV с разширени функции за възпроизвеждане на любимите ви видеоклипове без реклами.",
       "url": "http://dl.dropbox.com/scl/fi/uyuu3h01fnka06y859olh/SmartTube-Stable-v33.07-Official.apk?rlkey=dalvybgle24jzyecg4deqaywh&st=xsq0rk5w&dl=1",
@@ -440,13 +447,6 @@
       "url": "http://dl.dropbox.com/scl/fi/aaclt18ronbh70pe7qraf/Kodi-BG-23.0.1-ALPHA1-ARM-v8a-20261105.apk?rlkey=aoug6bgnnd6avgqa508h7jo86&st=1e0m8776&dl=1",
       "ver": " v23.0.1",
       "category": "Коди"
-    },
-    {
-      "title": "Flux BG",
-      "description": "💠Дата на добавяне: 03.11.2026\n💠Компилация: fidyBG\n💠Категория: Стрийминг\n💠Описание: Гледайте филми, сериали и телевизия в едно приложение за Android TV и Google TV. Flux събира в себе си красив каталог с информация от TMDB, търсене на торент релийзи чрез парсър сървъри Jackett/Prowlarr или JacRed, вграден торент енджин и плейър. Ако желаете може да ползвате и външен торент сървър (напр.TorrServe) или плейър по желание (напр.KODI,VLC,Vimu). Поддържа дори и m3u плейлисти с EPG за IPTV.\n⚠️Модифицирана версия с добавен български език.",
-      "url": "http://dl.dropbox.com/scl/fi/b2k1bjgiwxh9bn0xu3sh1/FluxBG-1.68-fidyBG.apk?rlkey=7y81z7qsjullku5caatumc6ht&st=wb5licq6&dl=1",
-      "ver": " v1.68",
-      "category": "Стрийминг"
     },
     {
       "title": "Emby for Android TV",
